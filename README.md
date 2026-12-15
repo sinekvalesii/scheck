@@ -32,4 +32,4 @@ UTM yoksa kaynak `website` olarak işaretlenir.
 
 ---
 
-Geliştiren: M. Selçuk (selcukyus) · selcukyus@outlook.com
+Geliştiren: selcukyus · selcukyuss@gmail.com
