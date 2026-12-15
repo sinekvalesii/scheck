@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-Check | Ücretsiz Stok Takip ve Barkodlu Satış Uygulaması</title>
+<meta name="description" content="Bakkal, büfe ve küçük mağazalar için ücretsiz Android uygulaması. Barkodla satış yapın, stoğu ve günlük kârı internet olmadan takip edin.">
+<link rel="canonical" href="https://sinekvalesii.github.io/scheck/">
+<meta name="theme-color" content="#08382c">
+<meta name="author" content="M. Selçuk (selcukyus)">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="S-Check">
+<meta property="og:title" content="S-Check | Ücretsiz stok takip ve barkodlu satış uygulaması">
+<meta property="og:description" content="Barkodu okutun, stoktan kendisi düşsün. Bakkal, büfe ve küçük mağazalar için ücretsiz, internetsiz çalışan Android uygulaması.">
+<meta property="og:url" content="https://sinekvalesii.github.io/scheck/">
+<meta property="og:image" content="https://sinekvalesii.github.io/scheck/assets/img/og-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="S-Check uygulamasının satış ekranı ve logosu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="S-Check | Ücretsiz stok takip ve barkodlu satış uygulaması">
+<meta name="twitter:description" content="Barkodu okutun, stoktan kendisi düşsün. Ücretsiz, internetsiz çalışan Android uygulaması.">
+<meta name="twitter:image" content="https://sinekvalesii.github.io/scheck/assets/img/og-1200x630.jpg">
+<meta name="google-play-app" content="app-id=com.scheck.pos">
+
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+
+<link rel="preload" href="assets/fonts/bricolage-grotesque-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/site.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "@id": "https://sinekvalesii.github.io/scheck/#app",
+      "name": "S-Check: POS ve Stok Takibi",
+      "alternateName": "S-Check",
+      "operatingSystem": "Android 7.0 ve üzeri",
+      "applicationCategory": "BusinessApplication",
+      "inLanguage": "tr",
+      "description": "Küçük işletmeler için barkodlu satış, stok takibi ve ciro/kâr raporu sunan, internetsiz çalışan ücretsiz Android uygulaması.",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.scheck.pos",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.scheck.pos",
+      "softwareVersion": "2.0.0",
+      "image": "https://sinekvalesii.github.io/scheck/assets/img/icon-512.png",
+      "screenshot": [
+        "https://sinekvalesii.github.io/scheck/assets/img/2-satis-720.webp",
+        "https://sinekvalesii.github.io/scheck/assets/img/3-sepet-720.webp",
+        "https://sinekvalesii.github.io/scheck/assets/img/6-raporlar-720.webp"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TRY" },
+      "author": { "@id": "https://sinekvalesii.github.io/scheck/#dev" },
+      "publisher": { "@id": "https://sinekvalesii.github.io/scheck/#dev" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sinekvalesii.github.io/scheck/#dev",
+      "name": "M. Selçuk",
+      "alternateName": "selcukyus",
+      "email": "mailto:selcukyus@outlook.com",
+      "url": "https://github.com/sinekvalesii"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://sinekvalesii.github.io/scheck/#site",
+      "url": "https://sinekvalesii.github.io/scheck/",
+      "name": "S-Check",
+      "inLanguage": "tr"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#" aria-label="S-Check ana sayfa">
+      <img src="assets/img/logo-128.webp" width="36" height="36" alt="">
+      <span>S-Check</span>
+    </a>
+    <nav class="nav" aria-label="Sayfa içi">
+      <a href="#kasa">Kasayı deneyin</a>
+      <a href="#ozellikler">Özellikler</a>
+      <a href="#sorular">Sorular</a>
+    </nav>
+    <a class="btn btn-small js-play" data-pos="header" href="https://play.google.com/store/apps/details?id=com.scheck.pos">İndir</a>
+  </div>
+</header>
+
+<main id="icerik">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="eyebrow">Bakkal, büfe ve küçük mağazalar için Android uygulaması</p>
+      <h1>Barkodu okutun, stoktan kendisi düşsün.</h1>
+      <p class="lead">S-Check satışı kaydeder, stoğu günceller ve akşam olduğunda günün cirosunu ve kârını hazır eder. Ücretsizdir, internet olmadan çalışır ve kayıtlarınız telefonunuzdan çıkmaz.</p>
+      <div class="cta-row">
+        <a class="play js-play" data-pos="hero" href="https://play.google.com/store/apps/details?id=com.scheck.pos">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a.8.8 0 0 0 1.2.7l14.4-8.5a.8.8 0 0 0 0-1.4L6.2 2.8A.8.8 0 0 0 5 3.5z"/></svg>
+          <span><small>Ücretsiz indirin</small>Google Play</span>
+        </a>
+        <a class="link-under" href="#kasa">Önce burada deneyin</a>
+      </div>
+      <p class="fine">Android 7.0 ve üzeri telefonlarda çalışır.</p>
+    </div>
+
+    <div class="hero-art">
+      <figure class="phone phone-hero">
+        <img src="assets/img/2-satis-720.webp" srcset="assets/img/2-satis-360.webp 360w, assets/img/2-satis-720.webp 720w" sizes="(max-width: 720px) 62vw, 330px" width="720" height="1598" alt="S-Check satış ekranı: ürün listesi, fiyatlar, stok adetleri ve sepet toplamı" fetchpriority="high">
+      </figure>
+      <div class="tag tag-a" aria-hidden="true"><span class="tag-price">0,00 ₺</span><span class="tag-name">Ücretsiz, reklamsız</span></div>
+      <div class="tag tag-b" aria-hidden="true"><span class="tag-price">Çevrimdışı</span><span class="tag-name">İnternet olmadan çalışır</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- DEFTER -->
+<section class="ledger-sec">
+  <div class="wrap ledger-in">
+    <div class="ledger-copy">
+      <h2>Akşam kasayı sayarken tutmayan para nereye gitti?</h2>
+      <p>Satış deftere yazılır, stok ayrıca düşülür, yapılan indirim bazen hiç yazılmaz. Gün sonunda kasa, defter ve raf üç ayrı rakam söyler.</p>
+      <p>S-Check her satışı numaralı bir fiş olarak kaydeder. Stok, ciro ve kâr aynı kayıttan hesaplandığı için birbirini tutar.</p>
+    </div>
+    <div class="notebook" aria-label="Elle tutulmuş bir satış defteri örneği">
+      <div class="nb-date">13 Aralık, Pazar</div>
+      <ul class="nb-lines">
+        <li>Peynir 2 × 165 <b>330</b></li>
+        <li>Çay 1 kg <b>215</b></li>
+        <li>Su 4 tane <b><s>60</s> 50</b></li>
+        <li>Deterjan <b>74,90</b></li>
+        <li>Ahmet abi indirim <b class="red">?</b></li>
+        <li>Kahve <b>189</b></li>
+      </ul>
+      <div class="nb-total">Toplam <s>868,90</s> <span class="red">858,90 ??</span></div>
+      <div class="nb-note red">kasada 838 var</div>
+    </div>
+  </div>
+</section>
+
+<!-- KASA DEMO -->
+<section class="till" id="kasa" aria-labelledby="kasa-baslik">
+  <div class="wrap">
+    <div class="till-head">
+      <h2 id="kasa-baslik">Kasayı burada deneyin</h2>
+      <p>Raftaki ürünlere dokunun. Barkod okutulmuş gibi sepete eklenir; indirim ve alınan nakde göre toplam ile para üstü hemen hesaplanır. Uygulamadaki satış ekranı da aynı hesabı yapar.</p>
+    </div>
+
+    <div class="till-grid">
+      <div class="shelf" role="group" aria-label="Demo ürünleri">
+        <div class="shelf-items" id="shelf"></div>
+        <a class="mini" id="mini" href="#receipt" hidden><span id="mini-text"></span><span>Fişi gör</span></a>
+
+        <div class="till-controls">
+          <fieldset>
+            <legend>İndirim</legend>
+            <div class="seg" id="discount">
+              <button type="button" data-d="0" aria-pressed="true">Yok</button>
+              <button type="button" data-d="a20" aria-pressed="false">20 ₺</button>
+              <button type="button" data-d="p10" aria-pressed="false">%10</button>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Müşteriden alınan</legend>
+            <div class="seg" id="cash">
+              <button type="button" data-c="exact" aria-pressed="false">Tam para</button>
+              <button type="button" data-c="20000" aria-pressed="false">200 ₺</button>
+              <button type="button" data-c="50000" aria-pressed="false">500 ₺</button>
+              <button type="button" data-c="100000" aria-pressed="false">1.000 ₺</button>
+            </div>
+          </fieldset>
+        </div>
+      </div>
+
+      <div class="receipt-col">
+        <div class="receipt" id="receipt" aria-live="polite">
+          <div class="r-head">
+            <strong>YILDIZ MARKET</strong>
+            <span id="r-meta"></span>
+          </div>
+          <ol class="r-lines" id="r-lines"></ol>
+          <p class="r-empty" id="r-empty">Sepet boş. Soldaki ürünlerden birine dokunun.</p>
+          <div class="r-sum" id="r-sum"></div>
+          <div class="r-foot">Bizi tercih ettiğiniz için teşekkür ederiz.</div>
+          <div class="stamp" id="stamp" hidden>Satış kaydedildi</div>
+        </div>
+        <div class="receipt-actions">
+          <button type="button" class="btn" id="complete" disabled>Satışı tamamla</button>
+          <button type="button" class="btn-ghost" id="clear">Sepeti temizle</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ÖZELLİKLER -->
+<section class="features" id="ozellikler" aria-label="Özellikler">
+  <div class="wrap">
+
+    <article class="feat">
+      <div class="feat-copy">
+        <p class="eyebrow">Satış ekranı</p>
+        <h3>Sepet, indirim ve para üstü aynı ekranda</h3>
+        <p>Ürünü telefon kamerasıyla, bağlı bir barkod okuyucuyla ya da adını yazarak bulun. Ödemeyi nakit, kart veya diğer olarak işaretleyin; alınan tutarı girdiğinizde para üstü görünür. Satışı tamamladıktan sonra fişi tek dokunuşla paylaşabilirsiniz.</p>
+      </div>
+      <figure class="phone">
+        <img src="assets/img/3-sepet-720.webp" srcset="assets/img/3-sepet-360.webp 360w, assets/img/3-sepet-720.webp 720w" sizes="(max-width: 720px) 70vw, 300px" width="720" height="1598" alt="Sepet ekranı: ürün adetleri, ara toplam, indirim, nakit ödeme ve para üstü" loading="lazy">
+      </figure>
+    </article>
+
+    <article class="feat feat-flip">
+      <div class="feat-copy">
+        <p class="eyebrow">Stok takibi</p>
+        <h3>Azalan ürün, raf boşalmadan önce işaretlenir</h3>
+        <p>Her ürün için bir kritik seviye belirlersiniz; altına inenler listede ayrıca görünür ve tek dokunuşla filtrelenir. Mal girişi, fire ve sayım ayrı hareket olarak kaydedilir. Bir ürünün ne zaman, neden azaldığını detay ekranında görürsünüz.</p>
+      </div>
+      <figure class="phone">
+        <img src="assets/img/5-urun-detay-720.webp" srcset="assets/img/5-urun-detay-360.webp 360w, assets/img/5-urun-detay-720.webp 720w" sizes="(max-width: 720px) 70vw, 300px" width="720" height="1598" alt="Ürün detay ekranı: satış ve alış fiyatı, kâr marjı, kritik seviye ve stok hareketleri" loading="lazy">
+      </figure>
+    </article>
+
+    <article class="feat">
+      <div class="feat-copy">
+        <p class="eyebrow">Raporlar</p>
+        <h3>Günün cirosu, brüt kârı ve en çok satan ürünü</h3>
+        <p>Bugün, son 7 gün, 30 gün ve 12 ay için ciro, brüt kâr, satış sayısı ve ortalama sepet tutarı. Satışlar sekmesinde her fişi tek tek açabilirsiniz. Yanlış girilen bir satışı iptal ettiğinizde ürünler stoğa geri eklenir.</p>
+      </div>
+      <figure class="phone">
+        <img src="assets/img/6-raporlar-720.webp" srcset="assets/img/6-raporlar-360.webp 360w, assets/img/6-raporlar-720.webp 720w" sizes="(max-width: 720px) 70vw, 300px" width="720" height="1598" alt="Raporlar ekranı: ciro, brüt kâr, satış sayısı, ortalama sepet ve günlük satış grafiği" loading="lazy">
+      </figure>
+    </article>
+
+    <article class="feat feat-flip">
+      <div class="feat-copy">
+        <p class="eyebrow">Kayıtlarınız</p>
+        <h3>Veriler telefonunuzda kalır, anahtarı sizdedir</h3>
+        <p>S-Check hesap açmanızı istemez ve kayıtları herhangi bir sunucuya göndermez. Yönetici PIN'i belirlerseniz kasadaki çalışan maliyetleri ve raporları göremez. Tek dosyalık yedek alabilir, ürün listenizi Excel ile içe ve dışa aktarabilirsiniz.</p>
+      </div>
+      <figure class="phone">
+        <img src="assets/img/7-ayarlar-720.webp" srcset="assets/img/7-ayarlar-360.webp 360w, assets/img/7-ayarlar-720.webp 720w" sizes="(max-width: 720px) 70vw, 300px" width="720" height="1598" alt="Ayarlar ekranı: işletme adı, KDV oranı, yönetici PIN'i, kasiyer modu ve yedekleme" loading="lazy">
+      </figure>
+    </article>
+
+  </div>
+</section>
+
+<!-- KURULUM -->
+<section class="setup" aria-labelledby="kurulum-baslik">
+  <div class="wrap setup-in">
+    <div>
+      <h2 id="kurulum-baslik">Bugün indirin, ilk satışı bugün yapın</h2>
+      <ol class="steps">
+        <li><h3>Google Play'den indirin</h3><p>Uygulama ücretsizdir. Kayıt formu ve e-posta doğrulaması yoktur.</p></li>
+        <li><h3>İşletmenizin adını yazın</h3><p>İsterseniz bir yönetici PIN'i belirleyin. Deneme için örnek ürünlerle de başlayabilirsiniz.</p></li>
+        <li><h3>Ürünlerinizi ekleyin</h3><p>Barkodu okutarak tek tek girin ya da hazır CSV şablonunu Excel'de doldurup hepsini bir kerede aktarın.</p></li>
+      </ol>
+    </div>
+    <figure class="video">
+      <video controls preload="none" poster="assets/img/video-poster.jpg" width="1280" height="720">
+        <source src="assets/video/s-check-tanitim.mp4" type="video/mp4">
+      </video>
+      <figcaption>30 saniyelik tanıtım videosu</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- SSS -->
+<section class="faq" id="sorular" aria-labelledby="sss-baslik">
+  <div class="wrap">
+    <h2 id="sss-baslik">Esnafın ilk sorduğu sorular</h2>
+    <div class="faq-grid">
+      <details>
+        <summary>Gerçekten ücretsiz mi?</summary>
+        <p>Evet. Uygulamada ücret, abonelik ya da reklam yok. Bütün özellikler ilk günden açık.</p>
+      </details>
+      <details>
+        <summary>İnternet olmadan çalışır mı?</summary>
+        <p>Satış, stok ve raporların hepsi telefonun içinde çalışır. İnternet yalnızca uygulamayı indirirken ve güncellerken gerekir.</p>
+      </details>
+      <details>
+        <summary>Kayıtlarım nerede saklanıyor?</summary>
+        <p>Yalnızca kendi telefonunuzda. Geliştirici dahil kimse kayıtlarınıza erişemez. Telefonunuzda Android yedeklemesi açıksa veriler kendi Google hesabınıza şifreli olarak yedeklenebilir.</p>
+      </details>
+      <details>
+        <summary>Telefonumu değiştirirsem ne olur?</summary>
+        <p>Ayarlar bölümünden “Yedek al” ile tek bir yedek dosyası oluşturun. Yeni telefonda S-Check'i kurup “Yedekten geri yükle” ile o dosyayı açtığınızda ürünler ve satışlar aynen gelir.</p>
+      </details>
+      <details>
+        <summary>Barkod tabancası bağlayabilir miyim?</summary>
+        <p>USB ya da Bluetooth ile bağlanan barkod okuyucular telefona klavye gibi bağlanır. Satış ekranındayken okuttuğunuz ürün doğrudan sepete eklenir. Okuyucu yoksa telefonun kamerası yeterlidir.</p>
+      </details>
+      <details>
+        <summary>Yüzlerce ürünüm var, tek tek mi gireceğim?</summary>
+        <p>Gerekmez. Ayarlar'dan CSV şablonunu indirin, Excel'de barkod, ad, fiyat ve stok sütunlarını doldurun ve içe aktarın.</p>
+      </details>
+      <details>
+        <summary>Kasadaki çalışan raporları görebilir mi?</summary>
+        <p>Yönetici PIN'i belirlediyseniz göremez. Kasiyer modunda satış yapılır; maliyetler, raporlar ve ayarlar PIN ile açılır.</p>
+      </details>
+      <details>
+        <summary>iPhone'da çalışıyor mu?</summary>
+        <p>Şu an yalnızca Android sürümü var. Android 7.0 ve üzeri telefon ve tabletlerde çalışır.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- SON ÇAĞRI -->
+<section class="final">
+  <div class="wrap final-in">
+    <img src="assets/img/logo-128.webp" width="88" height="88" alt="S-Check logosu" loading="lazy">
+    <h2>Yarın sabah kasayı S-Check ile açın.</h2>
+    <a class="play play-light js-play" data-pos="final" href="https://play.google.com/store/apps/details?id=com.scheck.pos">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a.8.8 0 0 0 1.2.7l14.4-8.5a.8.8 0 0 0 0-1.4L6.2 2.8A.8.8 0 0 0 5 3.5z"/></svg>
+      <span><small>Ücretsiz indirin</small>Google Play</span>
+    </a>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>S-Check'i <strong>M. Selçuk</strong> (selcukyus) geliştiriyor. Öneri ve hata bildirimleri için <a href="mailto:selcukyus@outlook.com">selcukyus@outlook.com</a> adresine yazabilirsiniz.</p>
+    <ul>
+      <li><a class="js-play" data-pos="footer" href="https://play.google.com/store/apps/details?id=com.scheck.pos">Google Play sayfası</a></li>
+      <li><a href="https://sites.google.com/view/scheckposcom/ana-sayfa">Gizlilik politikası</a></li>
+      <li>© 2026 selcukyus</li>
+    </ul>
+  </div>
+</footer>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>
